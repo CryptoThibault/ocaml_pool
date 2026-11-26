@@ -1,13 +1,14 @@
 # ocaml_pool
 
-## Compiler et lancer l’exercice `ex00`
+A collection of beginner exercises for learning OCaml. Each exercise lives in its own directory and includes example calls to run the code.
 
-Depuis la racine du dépôt, lance les commandes suivantes avec `ocamlopt` installé.
+`module00` introduces functions, conditionals, recursion, and console output through three exercises: checking a number's sign, counting down to zero, and computing integer powers.
+
+With `ocamlopt` and `make` installed, build and run an exercise from the repository root:
 
 ```sh
-cd module00/ex00
-ocamlopt -o ex00 ft_test_sign.ml && rm -f ft_test_sign.cmi ft_test_sign.cmx ft_test_sign.o
-./ex00
+make -C module00 ex00
+./module00/ex00/out
 ```
 
-`-o ex00` donne son nom à l’exécutable. Si la compilation réussit, `rm` supprime les trois fichiers intermédiaires. Le programme affiche `Hello, world!`.
+Use `make -C module00` to build all exercises, or `make -C module00 fclean` to remove generated files.

@@ -1,5 +1,9 @@
 OCAMLOPT ?= ocamlopt
 
+ifeq ($(shell uname -s),Darwin)
+export MACOSX_DEPLOYMENT_TARGET ?= $(shell sw_vers -productVersion)
+endif
+
 EXERCISES := $(sort $(patsubst %/,%,$(dir $(wildcard ex[0-9]*/*.ml))))
 EXECUTABLES := $(foreach exercise,$(EXERCISES),$(exercise)/out)
 
