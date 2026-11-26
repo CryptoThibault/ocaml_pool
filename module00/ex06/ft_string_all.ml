@@ -1,9 +1,10 @@
 let ft_string_all pred str =
-    let rec check len =
-        len = 0 ||
-        (pred (String.get str (len - 1)) && check (len - 1))
+    let rec check n =
+        n >= String.length str
+        || pred (String.get str n)
+        && check (n + 1)
     in
-    check (String.length str)
+    check 0
 
 let is_digit c = c >= '0' && c <= '9'
 
