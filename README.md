@@ -1,8 +1,14 @@
 # ocaml_pool
 
-A collection of beginner exercises for learning OCaml. Each exercise lives in its own directory and includes example calls to run the code.
+A collection of beginner exercises for learning OCaml, with example calls in each exercise.
 
-`module00` introduces functions, conditionals, recursion, and console output through three exercises: checking a number's sign, counting down to zero, and computing integer powers.
+## Modules
+
+### Basic syntax and semantics
+
+`module00` covers functions, conditionals, recursion, predicates, string transformations, and formatted output.
+
+## Build and run
 
 With `ocamlopt` and `make` installed, build and run an exercise from the repository root:
 
