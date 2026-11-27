@@ -8,6 +8,10 @@ A collection of beginner exercises for learning OCaml, with example calls in eac
 
 `module00` covers functions, conditionals, recursion, predicates, string transformations, and formatted output.
 
+### Recursion and higher-order functions
+
+`module01` explores recursion and functions that take or return other functions.
+
 ## Build and run
 
 With `ocamlopt` and `make` installed, build and run an exercise from the repository root:
@@ -18,3 +22,4 @@ make -C module00 ex00
 ```
 
 Use `make -C module00` to build all exercises, or `make -C module00 fclean` to remove generated files.
+Replace `module00` with `module01` to work with that module.
