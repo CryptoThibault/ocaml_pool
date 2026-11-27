@@ -10,7 +10,7 @@ A collection of beginner exercises for learning OCaml, with example calls in eac
 
 ### Recursion and higher-order functions
 
-`module01` explores recursion and functions that take or return other functions.
+`module01` covers optional arguments, mutual and tail recursion, higher-order functions, numerical sequences, summation, and approximation of π.
 
 ## Build and run
 
