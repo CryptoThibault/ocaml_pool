@@ -1,0 +1,7 @@
+*.cmi
+*.cmo
+*.cmx
+*.o
+
+/ex[0-9]*/a.out
+/ex[0-9]*/out

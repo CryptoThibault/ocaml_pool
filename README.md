@@ -12,6 +12,10 @@ A collection of beginner exercises for learning OCaml, with example calls in eac
 
 `module01` covers optional arguments, mutual and tail recursion, higher-order functions, numerical sequences, summation, and approximation of π.
 
+### Pattern Matching and Data Types
+
+`module02` introduces pattern matching and the definition and use of data types.
+
 ## Build and run
 
 With `ocamlopt` and `make` installed, build and run an exercise from the repository root:
@@ -22,4 +26,4 @@ make -C module00 ex00
 ```
 
 Use `make -C module00` to build all exercises, or `make -C module00 fclean` to remove generated files.
-Replace `module00` with `module01` to work with that module.
+Replace `module00` with the desired module directory.
