@@ -14,7 +14,7 @@ A collection of beginner exercises for learning OCaml, with example calls in eac
 
 ### Pattern Matching and Data Types
 
-`module02` introduces pattern matching and the definition and use of data types.
+`module02` covers pattern matching, lists, variants, records, and a DNA-to-protein simulation.
 
 ## Build and run
 
