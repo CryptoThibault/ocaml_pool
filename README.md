@@ -16,6 +16,10 @@ A collection of beginner exercises for learning OCaml, with example calls in eac
 
 `module02` covers pattern matching, lists, variants, records, and a DNA-to-protein simulation.
 
+### OCaml's modules language
+
+`module03` explores modules, signatures, and functors.
+
 ## Build and run
 
 With `ocamlopt` and `make` installed, build and run an exercise from the repository root:
