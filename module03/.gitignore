@@ -4,6 +4,7 @@
 *.o
 *.mli
 *.mli.tmp
+!/ex03/Deck.mli
 
 /ex[0-9]*/a.out
 /ex[0-9]*/out

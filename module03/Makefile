@@ -8,7 +8,8 @@ EXERCISES := $(sort $(patsubst %/,%,$(dir $(wildcard ex[0-9]*/*.ml))))
 EXECUTABLES := $(foreach exercise,$(EXERCISES),$(exercise)/out)
 EX ?= $(EXERCISES)
 INTERFACE_SOURCES := $(filter-out %/main.ml,$(foreach exercise,$(EX),$(wildcard $(exercise)/*.ml)))
-INTERFACES := $(INTERFACE_SOURCES:.ml=.mli)
+MANUAL_INTERFACES := ex03/Deck.mli
+INTERFACES := $(filter-out $(MANUAL_INTERFACES),$(INTERFACE_SOURCES:.ml=.mli))
 
 .PHONY: all interfaces clean fclean re $(EXERCISES)
 
@@ -16,12 +17,12 @@ all: $(EXERCISES)
 
 interfaces: $(INTERFACES)
 
-%.mli: %.ml
+$(INTERFACES): %.mli: %.ml
 	cd $(dir $<) && $(OCAMLOPT) -i $(notdir $<) > $(notdir $@).tmp && mv $(notdir $@).tmp $(notdir $@)
 
 clean:
 	rm -f ex[0-9]*/*.cmi ex[0-9]*/*.cmo ex[0-9]*/*.cmx ex[0-9]*/*.o
-	rm -f ex[0-9]*/*.mli ex[0-9]*/*.mli.tmp
+	rm -f $(filter-out $(MANUAL_INTERFACES),$(wildcard ex[0-9]*/*.mli)) ex[0-9]*/*.mli.tmp
 
 fclean: clean
 	rm -f $(EXECUTABLES) ex[0-9]*/a.out

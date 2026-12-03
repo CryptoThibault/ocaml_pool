@@ -18,7 +18,7 @@ A collection of beginner exercises for learning OCaml, with example calls in eac
 
 ### OCaml's modules language
 
-`module03` explores modules, signatures, and functors.
+`module03` covers nested modules, interfaces, and abstract types through playing cards and shuffled decks.
 
 ## Build and run
 
