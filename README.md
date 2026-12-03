@@ -20,6 +20,10 @@ A collection of beginner exercises for learning OCaml, with example calls in eac
 
 `module03` covers nested modules, interfaces, and abstract types through playing cards and shuffled decks.
 
+### Imperative features
+
+`module04` introduces imperative programming in OCaml, including `for` and `while` loops.
+
 ## Build and run
 
 With `ocamlopt` and `make` installed, build and run an exercise from the repository root:
