@@ -22,7 +22,7 @@ A collection of beginner exercises for learning OCaml, with example calls in eac
 
 ### Imperative features
 
-`module04` introduces imperative programming in OCaml, including `for` and `while` loops.
+`module04` covers loops, mutable state, arrays, file handling, and nearest-neighbor classification.
 
 ## Build and run
 
