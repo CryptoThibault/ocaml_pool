@@ -24,6 +24,10 @@ A collection of beginner exercises for learning OCaml, with example calls in eac
 
 `module04` covers loops, mutable state, arrays, file handling, and nearest-neighbor classification.
 
+### Functors
+
+`module05` covers functors, module signatures, type sharing, and destructive substitution through sets, hash tables, fixed-point numbers, and expression evaluators.
+
 ## Build and run
 
 With `ocamlopt` and `make` installed, build and run an exercise from the repository root:
