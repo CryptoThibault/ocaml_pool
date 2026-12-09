@@ -28,6 +28,10 @@ A collection of beginner exercises for learning OCaml, with example calls in eac
 
 `module05` covers functors, module signatures, type sharing, and destructive substitution through sets, hash tables, fixed-point numbers, and expression evaluators.
 
+### Object oriented programming - 1
+
+`module06` covers classes, private methods, immutable object updates, and parameterized classes through a Doctor Who battle simulation.
+
 ## Build and run
 
 With `ocamlopt` and `make` installed, build and run an exercise from the repository root:
@@ -39,3 +43,4 @@ make -C module00 ex00
 
 Use `make -C module00` to build all exercises, or `make -C module00 fclean` to remove generated files.
 Replace `module00` with the desired module directory.
+For `module06`, use the Makefile inside each exercise, for example `make -C module06/ex00`.
