@@ -32,6 +32,10 @@ A collection of beginner exercises for learning OCaml, with example calls in eac
 
 `module06` covers classes, private methods, immutable object updates, and parameterized classes through a Doctor Who battle simulation.
 
+### Object oriented programming - 2
+
+`module07` continues object-oriented programming in OCaml.
+
 ## Build and run
 
 With `ocamlopt` and `make` installed, build and run an exercise from the repository root:
@@ -43,4 +47,4 @@ make -C module00 ex00
 
 Use `make -C module00` to build all exercises, or `make -C module00 fclean` to remove generated files.
 Replace `module00` with the desired module directory.
-For `module06`, use the Makefile inside each exercise, for example `make -C module06/ex00`.
+From `module06` onward, use the Makefile inside each exercise, for example `make -C module07/ex00`.
