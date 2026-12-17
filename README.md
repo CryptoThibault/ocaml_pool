@@ -34,7 +34,7 @@ A collection of beginner exercises for learning OCaml, with example calls in eac
 
 ### Object oriented programming - 2
 
-`module07` continues object-oriented programming in OCaml.
+`module07` covers virtual classes, inheritance, and subtyping through molecules and balanced combustion reactions.
 
 ## Build and run
 
