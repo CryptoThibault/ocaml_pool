@@ -36,6 +36,10 @@ A collection of beginner exercises for learning OCaml, with example calls in eac
 
 `module07` covers virtual classes, inheritance, and subtyping through molecules and balanced combustion reactions.
 
+### Monoids and Monads
+
+`module08` introduces monoids and monads for combining values and composing computations.
+
 ## Build and run
 
 With `ocamlopt` and `make` installed, build and run an exercise from the repository root:
