@@ -38,7 +38,7 @@ A collection of beginner exercises for learning OCaml, with example calls in eac
 
 ### Monoids and Monads
 
-`module08` introduces monoids and monads for combining values and composing computations.
+`module08` covers monoids, arithmetic functors, and monads for exception handling and set operations.
 
 ## Build and run
 
